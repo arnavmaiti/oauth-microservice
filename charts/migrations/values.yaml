@@ -1,3 +1,5 @@
+# Local development only: the default credentials below are placeholders.
+# Change them (or use real secrets) before any shared or production deployment.
 image:
   repository: postgres
   tag: 15

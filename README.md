@@ -36,6 +36,7 @@ Go-based OAuth 2.0 + OIDC Authorization Server with a React frontend, designed t
 
 ### Build and Run With Docker Compose
 * Docker compose is used to build the development services
+* The default database credentials in `docker-compose.yaml` and the chart `values.yaml` files are local-development placeholders; change them before any shared or production deployment
 * Docker images can be built using `docker-compose build`. This builds Auth service and User service.
 * Container orchestration can then be turned on by `docker-compose up`.
   * Auth service is available on port 8080
